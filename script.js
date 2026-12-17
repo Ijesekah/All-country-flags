@@ -23,7 +23,23 @@ const flags = [
     { name:"Guinea-Bissau", code:"gw", continent:"Africa", direction:"West", capital:"Bissau"},
     { name:"Cape Verde", code:"cv", continent:"africa", direction:"West", capital:"Praia"},
     { name:"Mauritania", code:"mr", continent:"Africa", direction:"West", capital:"Nouakchott"},
-    { name:""}
+    //Africa East
+    { name:"Kenya", code:"ke", continent:"Africa", direction:"East", capital:"Nairobi"},
+    { name:"Ethopia", code:"et", continent:"Africa", direction:"East", capital:"Addis Ababa"},
+    { name:"Tanzania", code:"tz", continent:"Africa", direction:"East", capital:"Dodoma"},
+    { name:"Uganda", code:"ug", continent:"Africa", direction:"East", capital:"Kampala"},
+    { name:"Somalia", code:"so", continent:"Africa", direction:"East", capital:"Mogadishu"},
+    { name:"Rwanda", code:"rw", continent:"Africa", direction:"East", capital:"Kigali"},
+    { name:"Burundi", code:"bi", continent:"Africa", direction:"East", capital:"Gitega"},
+    { name:"Djibouti", code:"dj", continent:"Africa", direction:"East", capital:"Djibouti"},
+    { name:"Eritrea", code:"er", continent:"Africa", direction:"East", capital:"Asmara"},
+    { name:"South Sudan", code:"ss", continent:"Africa", direction:"East", capital:"Juba"},
+    { name:"Madagascar", code:"mg", continent:"Africa", direction:"East", capital:"Antananarivo"},
+    { name:"Mauritius", code:"mu", continent:"Africa", direction:"East", capital:"Port Louis"},
+    { name:"Seychelles", code:"sc", continent:"Africa", direction:"East", capital:"Victoria"},
+    { name:"Comoros", code:"km", continent:"Africa", direction:"East", capital:"Moroni"},
+    //Africa South
+    {}
 
 
 ]
