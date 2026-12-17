@@ -38,8 +38,24 @@ const flags = [
     { name:"Mauritius", code:"mu", continent:"Africa", direction:"East", capital:"Port Louis"},
     { name:"Seychelles", code:"sc", continent:"Africa", direction:"East", capital:"Victoria"},
     { name:"Comoros", code:"km", continent:"Africa", direction:"East", capital:"Moroni"},
-    //Africa South
-    {}
-
+    //Africa South / Central
+    { name:"Cameroon", code:"cm", continent:"Africa", direction:"West", capital:"Yaounde"},
+    { name:"Chad", code:"td", continent:"Africa", direction:"North", capital:"N'Djamena"},
+    { name:"Congo", code:"cg", continent:"Africa", direction:"West",capital:"Brazzaville"},
+    { name:"DR Congo", code:"cd", continent:"Africa", direction:"West", capital:"Kinshasa"},
+    { name:"Gabon", code:"ga", continent:"Africa", direction:"West", capital:"Libreville"},
+    { name:"Equatorial-Guinea", code:"gq", continent:"Africa", direction:"West", capital:"Malabo"},
+    { name:"Central African Republic", code:"cf", continent:"Africa", direction:"North", capital:"Bangui"},
+    { name:"Sao Tome and Principe", code:"st", continent:"Africa", direction:"West", capital:"Sao Tome"},
+    { name:"Angola", code:"ao", continent:"Africa", direction:"South", capital:"Luanda"},
+    { name:"Zambia", code:"zm", continent:"Africa", direction:"South",capital:"Lusaka"},
+    { name:"Zimbabwe", code:"zw", continent:"Africa", direction:"South", capital:"Harare"},
+    { name:"Botswana", code:"bw", continent:"Africa", direction:"South", capital:"Gaborone"},
+    { name:"Namibia", code:"na", continent:"Africa", direction:"South", capital:"Windhoek"},
+    { name:"South Africa", code:"za", continent:"Africa", direction:"South", capital:"Pretoria"},
+    { name:"Mozambique", code:"mz", continent:"Africa", direction:"South", capital:"Maputo"},
+    { name:"Malawi", code:"mw", continent:"Africa", direction:"South", capital:"Lilongwe"},
+    { name:"Lesotho", code:"ls", continent:"Africa", direction:"South", capital:"Maseru"},
+    { name:"Eswatini", code:"sz", continent:"Africa", direction:"South", capital:"Mbabane"}
 
 ]
