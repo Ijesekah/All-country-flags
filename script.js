@@ -57,5 +57,14 @@ const flags = [
     { name:"Malawi", code:"mw", continent:"Africa", direction:"South", capital:"Lilongwe"},
     { name:"Lesotho", code:"ls", continent:"Africa", direction:"South", capital:"Maseru"},
     { name:"Eswatini", code:"sz", continent:"Africa", direction:"South", capital:"Mbabane"}
+];
 
-]
+function showFlag() {
+    const search = document.getElementById("search").value.toLowerCase();
+    const continent = document.getElementById("continent").value;
+    const letter = document.getElementById("alphabet").value;
+    const direction = document.getElementById("direction").value;
+
+    const filtered = flags.filters(f => (f.name.toLowerCase().includes(search)) || f.capital.toLowerCase().includes(search) && (continent === "all" || f.continent === continent) && (letter === "all" || f.name.startsWith(letter)) && (direction === "all || f.direction === direction")
+);
+}
