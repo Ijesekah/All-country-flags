@@ -84,4 +84,4 @@ document.getElementById("continent").addEventListener("change", showFlags);
 document.getElementById("alphabet").addEventListener("change", showFlags);
 document.getElementById("direction").addEventListener("change", showFlags);
 
-showFlag();
+showFlags();
