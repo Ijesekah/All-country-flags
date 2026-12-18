@@ -65,18 +65,21 @@ function showFlags() {
     const letter = document.getElementById("alphabet").value;
     const direction = document.getElementById("direction").value;
 
-    const filtered = flags.filter(f => (f.name.toLowerCase().includes(search)) || f.capital.toLowerCase().includes(search) && (continent === "all" || f.continent === continent) && (letter === "all" || f.name.startsWith(letter)) && (direction === "all || f.direction === direction")
-);
+    const filtered = flags.filter(f =>
+        (f.name.toLowerCase().includes(search) || f.capital.toLowerCase().includes(search)) &&
+        (continent === "all" || f.continent === continent) &&
+        (letter === "all" || f.name.startsWith(letter)) &&
+        (direction === "all" || f.direction === direction)
+    );
 
-document.getElementById("count").textContent = `Showing $ {filtered.length} / ${flags.length} flags`;
-document.getElementById("flag-grid").innerHTML = filtered.map(f => 
-    `
-    <div class="flag-card>
+document.getElementById("count").textContent = `Showing ${filtered.length} / ${flags.length} flags`;
+document.getElementById("flag-grid").innerHTML = filtered.map(f => `
+    <div class="flag-card">
        <img src="https://flagcdn.com/${f.code}.svg" class="flag-image" alt="${f.name} flag" loading="lazy">
        <div class="country-name">${f.name}</div>
        <div class="country-info">Capital: ${f.capital}<br>Continent: ${f.continent} . ${f.direction}</div>
     </div>
-`).join("") || <p style='text-align:center'>No flags found</p>
+`).join("") || "<p style='text-align:center'>No flags found</p>";
 }
 
 document.getElementById("search").addEventListener("input", showFlags);
